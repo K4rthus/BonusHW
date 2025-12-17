@@ -1,0 +1,211 @@
+{
+  "brexit_entities": [
+    {
+      "document_id": "ru-10",
+      "title": "Тереза Мэй рассчитывает сохранить пост до завершения процедуры Brexit",
+      "entities": [
+        {"entity": "Тереза Мэй", "type": "PER", "context": "глава правительства Альбиона"},
+        {"entity": "The Telegraph", "type": "ORG", "context": "газета"},
+        {"entity": "Альбиона", "type": "LOC", "context": "Британия"},
+        {"entity": "Консервативной партии", "type": "ORG", "context": "партия тори"},
+        {"entity": "Борис Джонсон", "type": "PER", "context": "бывший министр иностранных дел Британии"},
+        {"entity": "Лондон", "type": "LOC", "context": "столица Британии"},
+        {"entity": "Мишелю Барнье", "type": "PER", "context": "главный переговорщик Брюсселя по брекзиту"},
+        {"entity": "Брюсселя", "type": "LOC", "context": "штаб-квартира ЕС"},
+        {"entity": "Северной Ирландии", "type": "LOC", "context": "часть Соединенного Королевства"},
+        {"entity": "Евросоюза", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "ЕС", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Брюсселе", "type": "LOC", "context": "место проведения саммита"},
+        {"entity": "Себастьян Курц", "type": "PER", "context": "австрийский канцлер"},
+        {"entity": "Ла-Манш", "type": "LOC", "context": "пролив между Британией и Европой"},
+        {"entity": "Еврокомиссия", "type": "ORG", "context": "исполнительный орган ЕС"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход Британии из ЕС"},
+        {"entity": "брекзит", "type": "EVT", "context": "выход Британии из ЕС"},
+        {"entity": "референдум", "type": "EVT", "context": "голосование о выходе из ЕС"},
+        {"entity": "саммит", "type": "EVT", "context": "встреча лидеров"},
+        {"entity": "дебаты", "type": "EVT", "context": "обсуждение будущего"},
+        {"entity": "процедура", "type": "PRO", "context": "процедура Brexit"},
+        {"entity": "план", "type": "PRO", "context": "план по выходу из ЕС"},
+        {"entity": "договор", "type": "PRO", "context": "торговый договор"},
+        {"entity": "соглашение", "type": "PRO", "context": "соглашение с ЕС"},
+        {"entity": "компромисс", "type": "PRO", "context": "компромиссное решение"}
+      ]
+    },
+    {
+      "document_id": "ru-11",
+      "title": "Европейские лидеры обсудят миграционный кризис и Brexit за ужином",
+      "entities": [
+        {"entity": "Австрии", "type": "LOC", "context": "председательствующая в ЕС"},
+        {"entity": "Евросоюза", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Жан-Клода Юнкера", "type": "PER", "context": "глава Еврокомиссии"},
+        {"entity": "Frontex", "type": "ORG", "context": "агентство по пограничному сотрудничеству"},
+        {"entity": "Чехии", "type": "LOC", "context": "страна ЕС"},
+        {"entity": "Словакии", "type": "LOC", "context": "страна ЕС"},
+        {"entity": "Италии", "type": "LOC", "context": "страна ЕС"},
+        {"entity": "Испании", "type": "LOC", "context": "страна ЕС"},
+        {"entity": "Терезы Мэй", "type": "PER", "context": "премьер Британии"},
+        {"entity": "Британии", "type": "LOC", "context": "Великобритания"},
+        {"entity": "Мишелем Барнье", "type": "PER", "context": "главный переговорщик ЕС"},
+        {"entity": "Дональда Туска", "type": "PER", "context": "глава Евросовета"},
+        {"entity": "Ирландии", "type": "LOC", "context": "страна"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход Британии из ЕС"},
+        {"entity": "брекзит", "type": "EVT", "context": "выход Британии из ЕС"},
+        {"entity": "саммит", "type": "EVT", "context": "неформальный саммит"},
+        {"entity": "конференция", "type": "EVT", "context": "конференция тори"},
+        {"entity": "переговоры", "type": "EVT", "context": "переговоры по Brexit"},
+        {"entity": "декларация", "type": "PRO", "context": "декларация о будущем партнерстве"},
+        {"entity": "соглашение", "type": "PRO", "context": "соглашение с Брюсселем"}
+      ]
+    },
+    {
+      "document_id": "ru-12",
+      "title": "Лондон отложил антироссийские санкции по делу Скрипалей до Brexit",
+      "entities": [
+        {"entity": "Лондону", "type": "LOC", "context": "правительство Британии"},
+        {"entity": "России", "type": "LOC", "context": "страна"},
+        {"entity": "The Guardian", "type": "ORG", "context": "британское издание"},
+        {"entity": "Бена Уоллеса", "type": "PER", "context": "замминистра внутренних дел"},
+        {"entity": "Великобритания", "type": "LOC", "context": "страна"},
+        {"entity": "ЕС", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Вашингтона", "type": "LOC", "context": "правительство США"},
+        {"entity": "Британской короны", "type": "ORG", "context": "монархия"},
+        {"entity": "Виргинские острова", "type": "LOC", "context": "заморская территория"},
+        {"entity": "Соединенного королевства", "type": "LOC", "context": "Великобритания"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход из ЕС"},
+        {"entity": "санкции", "type": "PRO", "context": "антироссийские санкции"},
+        {"entity": "закон", "type": "PRO", "context": "закон Магнитского"},
+        {"entity": "реестры", "type": "PRO", "context": "реестры владельцев"}
+      ]
+    },
+    {
+      "document_id": "ru-13",
+      "title": "СМИ: Британские спецслужбы готовятся ко \"Дню Х\" после Brexit",
+      "entities": [
+        {"entity": "Брюсселя", "type": "LOC", "context": "руководство ЕС"},
+        {"entity": "Великобритании", "type": "LOC", "context": "страна"},
+        {"entity": "Express", "type": "ORG", "context": "газета"},
+        {"entity": "Национальный координационный центр полиции", "type": "ORG", "context": "полицейское ведомство"},
+        {"entity": "Чарли Холл", "type": "PER", "context": "руководитель Центра"},
+        {"entity": "Ла-Манш", "type": "LOC", "context": "пролив"},
+        {"entity": "ВТО", "type": "ORG", "context": "Всемирная торговая организация"},
+        {"entity": "Луиза Хейг", "type": "PER", "context": "теневой министр внутренних дел"},
+        {"entity": "Мишель Барнье", "type": "PER", "context": "переговорщик по Brexit от ЕС"},
+        {"entity": "ЕС", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход из ЕС"},
+        {"entity": "план", "type": "PRO", "context": "план правительства"},
+        {"entity": "правила", "type": "PRO", "context": "правила ВТО"},
+        {"entity": "законы", "type": "PRO", "context": "экстренные законы"}
+      ]
+    },
+    {
+      "document_id": "ru-14",
+      "title": "Борис Джонсон назвал стратегию Brexit Терезы Мэй поясом смертника",
+      "entities": [
+        {"entity": "Борис Джонсон", "type": "PER", "context": "бывший министр иностранных дел Великобритании"},
+        {"entity": "Великобритании", "type": "LOC", "context": "страна"},
+        {"entity": "Европейского союза", "type": "ORG", "context": "ЕС"},
+        {"entity": "Терезы Мэй", "type": "PER", "context": "премьер-министр"},
+        {"entity": "Брюсселя", "type": "LOC", "context": "руководство ЕС"},
+        {"entity": "Mail on Sunday", "type": "ORG", "context": "издание"},
+        {"entity": "Мишелю Барнье", "type": "PER", "context": "главный переговорщик Брюсселя"},
+        {"entity": "Лондону", "type": "LOC", "context": "правительство Британии"},
+        {"entity": "Чекерса", "type": "LOC", "context": "загородная резиденция премьера"},
+        {"entity": "Лиам Фокс", "type": "PER", "context": "министр финансов"},
+        {"entity": "Евросоюз", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Доминик Рааб", "type": "PER", "context": "министр по Brexit"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход из ЕС"},
+        {"entity": "переговоров", "type": "EVT", "context": "переговоры по Brexit"},
+        {"entity": "стратегия", "type": "PRO", "context": "стратегия Brexit"},
+        {"entity": "позиция", "type": "PRO", "context": "позиция Мэй"},
+        {"entity": "предложения", "type": "PRO", "context": "предложения Чекерса"},
+        {"entity": "правила", "type": "PRO", "context": "правила ЕС"},
+        {"entity": "соглашение", "type": "PRO", "context": "соглашение по выходу"}
+      ]
+    },
+    {
+      "document_id": "ru-15",
+      "title": "Евросоюз по итогам саммита отказался пересмотреть условия Brexit",
+      "entities": [
+        {"entity": "БРЮССЕЛЬ", "type": "LOC", "context": "столица ЕС"},
+        {"entity": "РИА Новости", "type": "ORG", "context": "информационное агентство"},
+        {"entity": "Мария Князева", "type": "PER", "context": "корреспондент"},
+        {"entity": "Евросоюз", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Великобритании", "type": "LOC", "context": "страна"},
+        {"entity": "Жан-Клод Юнкер", "type": "PER", "context": "глава Еврокомиссии"},
+        {"entity": "Франции", "type": "LOC", "context": "страна"},
+        {"entity": "Эммануэль Макрон", "type": "PER", "context": "президент Франции"},
+        {"entity": "Брюсселе", "type": "LOC", "context": "место саммита"},
+        {"entity": "Британии", "type": "LOC", "context": "Великобритания"},
+        {"entity": "Лондон", "type": "LOC", "context": "правительство Британии"},
+        {"entity": "Еврокомиссия", "type": "ORG", "context": "исполнительный орган ЕС"},
+        {"entity": "Северной Ирландии", "type": "LOC", "context": "часть Великобритании"},
+        {"entity": "Соединенного Королевства", "type": "LOC", "context": "Великобритания"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход из ЕС"},
+        {"entity": "саммит", "type": "EVT", "context": "саммит лидеров ЕС"},
+        {"entity": "переговоры", "type": "EVT", "context": "переговоры по Brexit"},
+        {"entity": "договоренность", "type": "PRO", "context": "договоренность о Brexit"},
+        {"entity": "соглашение", "type": "PRO", "context": "соглашение об отделении"},
+        {"entity": "декларация", "type": "PRO", "context": "политическая декларация"},
+        {"entity": "механизм", "type": "PRO", "context": "защитный механизм"},
+        {"entity": "комиссия", "type": "PRO", "context": "совместная комиссия"}
+      ]
+    },
+    {
+      "document_id": "ru-16",
+      "title": "Саммит ЕС по Brexit завершился",
+      "entities": [
+        {"entity": "БРЮССЕЛЬ", "type": "LOC", "context": "столица ЕС"},
+        {"entity": "РИА Новости", "type": "ORG", "context": "информационное агентство"},
+        {"entity": "Мария Князева", "type": "PER", "context": "корреспондент"},
+        {"entity": "Евросоюза", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Дональда Туска", "type": "PER", "context": "глава Евросовета"},
+        {"entity": "Великобритании", "type": "LOC", "context": "страна"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход из ЕС"},
+        {"entity": "саммит", "type": "EVT", "context": "саммит ЕС"},
+        {"entity": "соглашение", "type": "PRO", "context": "соглашение о выходе"}
+      ]
+    },
+    {
+      "document_id": "ru-17",
+      "title": "Мэй покинула саммит лидеров ЕС",
+      "entities": [
+        {"entity": "БРЮССЕЛЬ", "type": "LOC", "context": "столица ЕС"},
+        {"entity": "РИА Новости", "type": "ORG", "context": "информационное агентство"},
+        {"entity": "Мария Князева", "type": "PER", "context": "корреспондент"},
+        {"entity": "Великобритании", "type": "LOC", "context": "страна"},
+        {"entity": "Тереза Мэй", "type": "PER", "context": "премьер-министр"},
+        {"entity": "ЕС", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Дональда Туска", "type": "PER", "context": "глава Евросовета"},
+        {"entity": "Брюсселе", "type": "LOC", "context": "место саммита"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход из ЕС"},
+        {"entity": "саммит", "type": "EVT", "context": "саммит лидеров ЕС"},
+        {"entity": "гарантии", "type": "PRO", "context": "дополнительные гарантии"},
+        {"entity": "соглашение", "type": "PRO", "context": "соглашение о выходе"}
+      ]
+    },
+    {
+      "document_id": "ru-18",
+      "title": "Глава минфина Британии заявил о риске срыва Brexit",
+      "entities": [
+        {"entity": "Британии", "type": "LOC", "context": "Великобритания"},
+        {"entity": "Евросоюзом", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Филип Хаммонд", "type": "PER", "context": "министр финансов"},
+        {"entity": "ITV", "type": "ORG", "context": "телеканал"},
+        {"entity": "Терезой Мэй", "type": "PER", "context": "премьер-министр"},
+        {"entity": "ЕС", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Великобритании", "type": "LOC", "context": "страна"},
+        {"entity": "Евросоюза", "type": "ORG", "context": "Европейский союз"},
+        {"entity": "Стив Баркли", "type": "PER", "context": "новый министр по делам Brexit"},
+        {"entity": "Доминика Рааба", "type": "PER", "context": "бывший министр по Brexit"},
+        {"entity": "Лондон", "type": "LOC", "context": "правительство Британии"},
+        {"entity": "Брюсселем", "type": "LOC", "context": "руководство ЕС"},
+        {"entity": "Brexit", "type": "EVT", "context": "выход из ЕС"},
+        {"entity": "референдуме", "type": "EVT", "context": "референдум о выходе"},
+        {"entity": "переговоры", "type": "EVT", "context": "переговоры между Лондоном и Брюсселем"},
+        {"entity": "сделка", "type": "PRO", "context": "сделка с ЕС"},
+        {"entity": "документ", "type": "PRO", "context": "документ для парламента"},
+        {"entity": "период", "type": "PRO", "context": "переходный период"}
+      ]
+    }
+  ]
+}
